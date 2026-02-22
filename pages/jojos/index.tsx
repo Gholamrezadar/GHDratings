@@ -33,7 +33,7 @@ export default function ShippudenPage() {
     "vote_count": "46k",
     "imdb_url": "https://www.imdb.com/title/tt2359704/",
     "aniwatch_url": "https://9animetv.to/watch/jojos-bizarre-adventure-17864",
-    "aniwatch_start": 12352,
+    "aniwatch_start": 12351,
     "title_url": "https://www.animefillerlist.com/shows/jojos-bizarre-adventure-tv",
     "pic": "https://m.media-amazon.com/images/M/MV5BMzIyNzY4NTMtNmVhYS00OWFhLTkwMWMtOGFkNTdmNWU2ZDdiXkEyXkFqcGc@.jpg",
   }

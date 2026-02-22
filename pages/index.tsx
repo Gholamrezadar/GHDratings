@@ -49,11 +49,25 @@ export default function Home() {
     "vote_count": "46k",
     "imdb_url": "https://www.imdb.com/title/tt2359704/",
     "aniwatch_url": "https://9animetv.to/watch/jojos-bizarre-adventure-17864",
-    "aniwatch_start": 12352,
+    "aniwatch_start": 72036,
     "title_url": "https://www.animefillerlist.com/shows/jojos-bizarre-adventure-tv",
     "pic": "https://m.media-amazon.com/images/M/MV5BMzIyNzY4NTMtNmVhYS00OWFhLTkwMWMtOGFkNTdmNWU2ZDdiXkEyXkFqcGc@.jpg",
     "url": "jojos"
 
+  });
+
+  
+  const [onepieceDetails, setonepieceDetails] = useState({
+    "title": "One Piece",
+    "rating": "9.0",
+    "year": "1999-Now",
+    "vote_count": "344k",
+    "imdb_url": "https://www.imdb.com/title/tt0388629/",
+    "aniwatch_url": "https://9animetv.to/watch/one-piece-100",
+    "aniwatch_start": 2142,
+    "title_url": "https://www.animefillerlist.com/shows/one-piece",
+    "pic": "https://m.media-amazon.com/images/M/MV5BMTNjNGU4NTUtYmVjMy00YjRiLTkxMWUtNzZkMDNiYjZhNmViXkEyXkFqcGc@.jpg",
+    "url": "onepiece"
   });
 
   return (
@@ -68,6 +82,7 @@ export default function Home() {
         <ShowDetailsComponentHome ShowDetails={narutoDetails} />
         <ShowDetailsComponentHome ShowDetails={shippudenDetails} />
         <ShowDetailsComponentHome ShowDetails={jojosDetails} />
+        <ShowDetailsComponentHome ShowDetails={onepieceDetails} />
 
       </div>
     </div>

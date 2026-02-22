@@ -33,7 +33,7 @@ export default function ShippudenPage() {
     "vote_count": "144k",
     "imdb_url": "https://www.imdb.com/title/tt0409591/",
     "aniwatch_url": "https://9animetv.to/watch/naruto-677",
-    "aniwatch_start": 12352,
+    "aniwatch_start": 12351,
     "title_url": "https://www.animefillerlist.com/shows/naruto",
     "pic": "https://m.media-amazon.com/images/M/MV5BZTNjOWI0ZTAtOGY1OS00ZGU0LWEyOWYtMjhkYjdlYmVjMDk2XkEyXkFqcGc@.jpg",
   }
